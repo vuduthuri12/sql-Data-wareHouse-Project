@@ -23,3 +23,8 @@ and delivers business-ready datasets using Star Schema modeling.
 
 The primary objective is to build a reliable and scalable 
 data foundation for business analytics and reporting.
+
+## Data Architecture
+
+The data architecture follows the Medallion Architecture,
+consisting of Bronze, Silver, and Gold layers.
