@@ -1,2 +1,25 @@
-# sql-Data-wareHouse-Project
-This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project, it highlights industry best practices in data engineering and analytics.
+[![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)](https://learn.microsoft.com/en-us/sql/sql-server/)
+
+[![T-SQL](https://img.shields.io/badge/T--SQL-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/sql/t-sql/language-reference)
+
+[![ETL](https://img.shields.io/badge/ETL-Pipeline-orange?style=for-the-badge)](./scripts)
+
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](./LICENSE)
+
+![Architecture](https://img.shields.io/badge/Architecture-Medallion-purple?style=for-the-badge)
+![Data Model](https://img.shields.io/badge/Data%20Model-Star%20Schema-blue?style=for-the-badge)
+![Data Quality](https://img.shields.io/badge/Data%20Quality-SQL-green?style=for-the-badge)
+
+
+## Project Overview
+
+This project demonstrates the development of an end-to-end 
+Data Warehouse using Microsoft SQL Server, following the 
+Medallion Architecture (Bronze, Silver, and Gold).
+
+It integrates data from CRM and ERP source systems through 
+ETL pipelines, performs data cleansing and transformation, 
+and delivers business-ready datasets using Star Schema modeling.
+
+The primary objective is to build a reliable and scalable 
+data foundation for business analytics and reporting.
