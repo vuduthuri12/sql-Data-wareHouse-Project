@@ -193,3 +193,146 @@ The validation strategy covers:
 | [Data Catalog](docs/data_catalog.md) | Gold Layer column definitions |
 | [Naming Conventions](docs/naming_conventions.md) | Database naming standards |
 | [Data Layers](docs/data_layers.pdf) | Detailed architecture layer documentation |
+
+
+---
+
+## Repository Structure
+
+```text
+sql-Data-wareHouse-Project/
+│
+├── datasets/                    # Raw CRM and ERP datasets
+│
+├── docs/                        # Project documentation
+│   ├── data_architecture.webp
+│   ├── data_flow.webp
+│   ├── data_integration.webp
+│   ├── data_model.webp
+│   ├── ETL.webp
+│   ├── data_catalog.md
+│   ├── naming_conventions.md
+│   └── data_layers.pdf
+│
+├── scripts/                     # SQL implementation
+│   ├── bronze/                  # Data ingestion
+│   ├── silver/                  # Data transformation
+│   └── gold/                    # Dimensional modeling
+│
+├── tests/                       # Data quality checks
+├── LICENSE                      # MIT License
+└── README.md                    # Project documentation
+```
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
+- Git
+- CRM and ERP source datasets
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/vuduthuri12/sql-Data-wareHouse-Project.git
+```
+
+### Step 2: Initialize the Data Warehouse
+
+Create the database and the required schemas:
+
+```sql
+CREATE DATABASE DataWarehouse;
+GO
+
+USE DataWarehouse;
+GO
+
+CREATE SCHEMA bronze;
+GO
+
+CREATE SCHEMA silver;
+GO
+
+CREATE SCHEMA gold;
+GO
+```
+
+If the database and schemas already exist, skip this step.
+
+### Step 3: Load the Bronze Layer
+
+- Execute the Bronze Layer table creation scripts.
+- Update the CSV file paths in the data loading scripts.
+- Create and execute the Bronze stored procedure.
+
+```sql
+EXEC bronze.load_bronze;
+```
+
+### Step 4: Process the Silver Layer
+
+- Execute the Silver Layer table creation scripts.
+- Run the data cleansing and transformation scripts.
+- Validate the transformed datasets.
+
+### Step 5: Build the Gold Layer
+
+Execute the Gold Layer scripts to create the analytical views:
+
+- gold.dim_customers
+- gold.dim_products
+- gold.fact_sales
+
+### Step 6: Validate the Data
+
+Execute the available data quality scripts in the tests
+directory to verify data consistency and integrity.
+
+---
+
+## Future Enhancements
+
+- Implement incremental data loading.
+- Automate ETL workflows using Apache Airflow.
+- Implement Slowly Changing Dimensions (SCD Type 2).
+- Integrate Power BI for interactive dashboards.
+- Implement automated data quality testing.
+- Introduce pipeline monitoring and logging.
+- Explore cloud data warehousing using Google BigQuery.
+- Implement CI/CD for SQL deployment.
+
+  ---
+
+## Acknowledgements
+
+This project was developed as a hands-on Data Engineering
+learning project inspired by the SQL Data Warehouse course
+by Data with Baraa.
+
+Credits to Data with Baraa for the reference architecture,
+datasets, diagrams, and learning materials.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for more information.
+
+## About the Author
+
+**Vuduthuri Naveen Reddy**
+
+Computer Science and Engineering (AI & ML) Student
+
+Passionate about Data Engineering, Data Analytics,
+Machine Learning, and building reliable data solutions.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/vuduthuri12)
+
+---
+
+If you find this project useful, consider giving
+the repository a star!
