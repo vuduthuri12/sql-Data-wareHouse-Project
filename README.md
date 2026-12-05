@@ -162,3 +162,21 @@ dimension views connected through surrogate keys.
 
 For detailed column definitions, refer to the
 [Data Catalog](docs/data_catalog.md).
+
+---
+
+## Data Quality and Validation
+
+Data quality checks are used to improve the accuracy,
+consistency, and reliability of warehouse data.
+
+The validation strategy covers:
+
+- Duplicate and NULL key detection.
+- Missing and invalid value identification.
+- Unwanted whitespace detection.
+- Date consistency validation.
+- Sales amount, quantity, and price validation.
+- Data standardization checks.
+- Referential integrity between fact and dimension views.
+- Source-to-target record count verification.
