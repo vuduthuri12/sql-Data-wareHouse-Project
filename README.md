@@ -39,3 +39,26 @@ consisting of Bronze, Silver, and Gold layers.
 | Bronze | Raw data ingestion | CSV files, BULK INSERT, Stored Procedures |
 | Silver | Data cleansing and transformation | T-SQL, Data Standardization, Data Validation |
 | Gold | Business-ready data | SQL Views, Star Schema, Data Integration |
+
+
+
+### Bronze Layer — Raw Data
+
+- Ingests raw data from CRM and ERP source systems.
+- Preserves the original source data without transformations.
+- Implements batch processing using BULK INSERT.
+- Uses a full-load strategy with Truncate and Insert.
+
+### Silver Layer — Cleaned Data
+
+- Removes duplicate and invalid records.
+- Handles missing values and inconsistent data formats.
+- Performs data cleansing, standardization, and normalization.
+- Applies derived columns and data enrichment techniques.
+
+### Gold Layer — Business-Ready Data
+
+- Integrates cleaned data from the Silver Layer.
+- Implements dimensional modeling using Star Schema.
+- Creates fact and dimension views.
+- Provides structured data for business analytics and reporting.
