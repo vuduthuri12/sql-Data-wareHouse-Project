@@ -118,3 +118,10 @@ processing layers.
 - Populates cleaned tables in the Silver Layer.
 - Creates analytical views in the Gold Layer.
 - Uses stored procedures for reusable data loading.
+
+<details>
+<summary>ETL Methods — Reference Diagram</summary>
+
+![ETL Methods](docs/ETL.png)
+
+</details>
