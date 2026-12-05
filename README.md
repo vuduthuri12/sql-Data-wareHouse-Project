@@ -86,4 +86,35 @@ different business systems: CRM and ERP.
 
 Data from both systems is integrated using common business
 keys to create a unified view of customers, products, and
-sales transactions.
+sales transactions
+
+---
+
+## ETL Pipeline and Data Flow
+
+The ETL pipeline transforms raw source data into reliable,
+structured, and business-ready datasets through multiple
+processing layers.
+
+![Data Flow](docs/data_flow.png)
+
+### Extraction
+
+- Extracts data from six CRM and ERP CSV datasets.
+- Performs full extraction using batch processing.
+- Loads raw data into Bronze Layer tables.
+
+### Transformation
+
+- Removes duplicate records and unwanted spaces.
+- Handles missing and invalid values.
+- Standardizes categorical values and date formats.
+- Applies business rules and data enrichment.
+- Integrates related datasets using SQL joins.
+
+### Loading
+
+- Uses a full-load strategy with Truncate and Insert.
+- Populates cleaned tables in the Silver Layer.
+- Creates analytical views in the Gold Layer.
+- Uses stored procedures for reusable data loading.
