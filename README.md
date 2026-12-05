@@ -125,3 +125,40 @@ processing layers.
 ![ETL Methods](docs/ETL.png)
 
 </details>
+---
+
+## Data Modeling — Star Schema
+
+The Gold Layer implements a Star Schema to simplify
+analytical queries and support business intelligence.
+
+The model consists of one central fact view and two
+dimension views connected through surrogate keys.
+
+![Star Schema](docs/data_model.png)
+
+### Dimension Views
+
+| View | Description |
+|------|-------------|
+| gold.dim_customers | Customer demographic and geographic information |
+| gold.dim_products | Product details, categories, cost, and product attributes |
+
+### Fact View
+
+| View | Description |
+|------|-------------|
+| gold.fact_sales | Sales transactions, order dates, quantities, prices, and sales amounts |
+
+### Key Modeling Concepts
+
+- Surrogate Keys
+- Fact and Dimension Modeling
+- One-to-Many Relationships
+- Business Keys
+- Dimensional Modeling
+- Data Integration
+- Analytical SQL Views
+
+For detailed column definitions, refer to the
+[Data Catalog](docs/data_catalog.md).
