@@ -28,3 +28,14 @@ data foundation for business analytics and reporting.
 
 The data architecture follows the Medallion Architecture,
 consisting of Bronze, Silver, and Gold layers.
+
+
+![Data Architecture](docs/data_architecture.png)
+
+### Architecture Layers
+
+| Layer | Purpose | Implementation |
+|-------|---------|----------------|
+| Bronze | Raw data ingestion | CSV files, BULK INSERT, Stored Procedures |
+| Silver | Data cleansing and transformation | T-SQL, Data Standardization, Data Validation |
+| Gold | Business-ready data | SQL Views, Star Schema, Data Integration |
