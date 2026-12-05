@@ -62,3 +62,28 @@ consisting of Bronze, Silver, and Gold layers.
 - Implements dimensional modeling using Star Schema.
 - Creates fact and dimension views.
 - Provides structured data for business analytics and reporting.
+
+
+---
+
+## Data Integration
+
+The data warehouse integrates six source datasets from two
+different business systems: CRM and ERP.
+
+![Data Integration](docs/data_integration.png)
+
+### Source Systems
+
+| Source | Dataset | Description |
+|--------|---------|-------------|
+| CRM | crm_cust_info | Customer information |
+| CRM | crm_prd_info | Product information |
+| CRM | crm_sales_details | Sales transactions |
+| ERP | erp_cust_az12 | Additional customer details |
+| ERP | erp_loc_a101 | Customer location information |
+| ERP | erp_px_cat_g1v2 | Product categories and subcategories |
+
+Data from both systems is integrated using common business
+keys to create a unified view of customers, products, and
+sales transactions.
