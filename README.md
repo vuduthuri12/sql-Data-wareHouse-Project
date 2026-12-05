@@ -180,3 +180,16 @@ The validation strategy covers:
 - Data standardization checks.
 - Referential integrity between fact and dimension views.
 - Source-to-target record count verification.
+---
+
+## Project Documentation
+
+| Document | Description |
+|----------|-------------|
+| [Data Architecture](docs/data_architecture.webp) | High-level warehouse architecture |
+| [Data Flow](docs/data_flow.webp) | End-to-end data lineage |
+| [Data Integration](docs/data_integration.webp) | CRM and ERP relationships |
+| [Data Model](docs/data_model.webp) | Sales Star Schema |
+| [Data Catalog](docs/data_catalog.md) | Gold Layer column definitions |
+| [Naming Conventions](docs/naming_conventions.md) | Database naming standards |
+| [Data Layers](docs/data_layers.pdf) | Detailed architecture layer documentation |
